@@ -1,0 +1,126 @@
+#parent{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: antiquewhite;
+    left: 0;
+    top: 0;
+}
+#logo{
+    position: absolute;
+    top: 3%;
+    margin-left: 3%;
+    width: 5%;
+    height: 4%;
+}
+#start{
+    position: absolute;
+    right: 2%;
+    top: 2%;
+    padding: 0.5%;
+    width: 10%;
+    border: none;
+    outline: none;
+    background-color: red;
+    border-radius: 5%;
+    color: white;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#merch{
+    position: absolute;
+    left: 15%;
+    top: 1.5%;
+    width: 10%;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#cash{
+    position: absolute;
+    left: 21%;
+    top: 1.5%;
+    width: 10%;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#dev{
+    position: absolute;
+    left: 26%;
+    top: 1.5%;
+    width: 10%;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#log{
+    position: absolute;
+    left: 33%;
+    top: 1.5%;
+    width: 10%;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#right{
+    position: absolute;
+    width: 40%;
+    height: 80%;
+    top: 18%;
+    background-image: url(images/bg.png);
+    background-size: cover;
+    right: 10%;
+}
+#left{
+    position: absolute;
+    width: 50%;
+    height: 80%;
+    left: 0%;
+    top: 18%;
+    background-color: antiquewhite;
+}
+#parg{
+    position: absolute;
+    top: 15%;
+    left: 20%;
+}
+#simple{
+    font-weight: bolder;
+    font-size: 300%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(131, 46, 46);
+}
+#setup{
+    font-family: Arial, Helvetica, sans-serif;
+}
+#form{
+    position: absolute;
+    top: 77%;
+    left: 20%;
+
+}
+#forme{
+    position: absolute;
+    top: 77%;
+    left: 50%;
+}
+#create{
+    padding: 5%;
+    width: 120%;
+    border: none;
+    outline: none;
+    background-color: red;
+    border-radius: 5%;
+    color: white;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+#creat{
+    padding: 5%;
+    width: 110%;
+    border: none;
+    outline: none;
+    background-color: antiquewhite;
+    border-radius: 10%;
+    color: red;
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
